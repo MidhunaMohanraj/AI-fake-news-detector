@@ -3,7 +3,7 @@ app.py — Fake News Detector Streamlit UI
 Run:  streamlit run app.py
 (Train the model first with:  python train.py)
 """
-   
+        
 import os
 import pickle
 import re
